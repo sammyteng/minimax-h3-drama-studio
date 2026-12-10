@@ -48,6 +48,17 @@ git clone https://github.com/sammyteng/minimax-h3-drama-studio.git ~/.agents/ski
 
 ---
 
+## Google Colab Setup / 云卡快速启动
+
+1. **Open Notebook**: Launch [`H3_Toybox.ipynb`](https://colab.research.google.com/github/dseditor/minimax-h3-colab/blob/main/H3_Toybox.ipynb) in Google Colab and choose an **L4** / **A100** / **H100** GPU (`>= 8.0` compute capability, driver `>= 580`; `T4` is unsupported).
+2. **Save VRAM & Skip Prompts**: In Cell 2 uncheck `INCLUDE_REWRITER = False` and `INSTALL_IMAGE = False` (saves ~17 GB download); in Cell 3 uncheck `SAVE_TO_DRIVE = False`.
+3. **Get Tunnel URL**: Run Cells 1–4 and copy `https://<your-tunnel>.trycloudflare.com` (if Cloudflare returns `429`, restart tunnel with `cloudflared tunnel --no-autoupdate --protocol http2 --url http://127.0.0.1:8190`).
+4. **Release GPU After Render**: Click `Runtime -> Disconnect and delete runtime` and verify `Manage sessions` is empty immediately after completion.
+
+> Full step-by-step guide, compute-unit estimates, keep-alive tips, and troubleshooting: [references/colab_setup_guide.md](references/colab_setup_guide.md)
+
+---
+
 ## Quick Start / 快速上手
 
 Prepare a project folder (e.g., `./my_drama_ep01/`) containing `shots.json` (see [`examples/shots.example.json`](examples/shots.example.json)) and `ref_assets/`:
@@ -88,6 +99,7 @@ minimax-h3-drama-studio/
 ├── examples/
 │   └── shots.example.json                # Minimal T2VA + Ref2VA schema example
 ├── references/
+│   ├── colab_setup_guide.md              # Step-by-step Google Colab GPU & tunnel guide
 │   ├── script_9element_template.md       # 60s 4-quadrant & 9-element storyboard spec
 │   └── h3_official_prompt_spec.md        # Official H3 Ref2VA/T2VA/Extend & API spec
 └── scripts/

@@ -82,6 +82,8 @@ description: Use when creating live-action or cinematic AI short dramas, writing
    - 先用 `--only-shot S02` 跑 1 镜人物出场镜头：用 `ffprobe`、`volumedetect` 与抽帧检查真人质感 + 原生声音有效后，再跑其余镜头（脚本自动 `[SKIP]` 已下完的镜号）；
    - **跑完立刻释放云卡**：浏览器端执行 `Disconnect and delete runtime` 并检查 `Manage sessions` 为空，终端用 `colab usage` 核验无活跃占卡。
 
+> 完整从零打开 `H3_Toybox.ipynb`、选卡、隧道排障与停卡图文步骤见：[references/colab_setup_guide.md](references/colab_setup_guide.md)
+
 ---
 
 ## 五、 通用生产脚本调用
