@@ -1,0 +1,26 @@
+[
+  {
+    "shot_id": "S01",
+    "episode": 1,
+    "index": 1,
+    "timecode": "00:00–00:05",
+    "mode": "text",
+    "refs": [],
+    "scene_break_after": false,
+    "subtitle_speaker": "主角A",
+    "subtitle_zh": "凌晨三点，这栋楼里本该空无一人。",
+    "h3_prompt": "integrated_multimodal_description: [Shot 1] Live-action, realistic Chinese urban suspense thriller cinema style, shot on ARRI Alexa 35 with an 85mm macro lens, shallow depth of field, and subtle 35mm film grain. An overhead extreme close-up captures pouring midnight rain splashing into a dark puddle while two black-gloved hands hold a brass keycard stamped with \"302\". Camera executes a Push In with small amplitude at slow speed. A calm young Chinese male baritone voice (S1) says in an off-screen voiceover: <d>[Chinese] 凌晨三点，这栋楼里本该空无一人。</d>\n\noverall_soundscape:\nHeavy midnight rain patters furiously onto wet asphalt puddles as water drips steadily.\n\nnon_diegetic_music:\nA very low sustained solo cello drone enters softly at slow tempo, holding steady tension."
+  },
+  {
+    "shot_id": "S02",
+    "episode": 1,
+    "index": 2,
+    "timecode": "00:05–00:10",
+    "mode": "ref",
+    "refs": ["lead_a", "night_corridor"],
+    "scene_break_after": false,
+    "subtitle_speaker": "主角A",
+    "subtitle_zh": "门锁被动过，刚才有人进来。",
+    "h3_prompt": "subject_definitions:\n<Subject 1> is the 28-year-old male investigator from @Image1, with damp short black hair, wearing a dark-navy trench coat and a brushed silver collar pin.\n<Subject 2> is the damp 1990s apartment corridor from @Image2, with wet terrazzo floor, flickering 6500K cold cyan tube light, and a 3000K warm-lit glass security booth at the end.\n\nsummary:\n[reference generation] <Subject 1> steps calmly into <Subject 2>, checks the door latch, and speaks aloud under the flickering light.\n\nretention_analysis:\n<Subject 1> (appears in [Shot 1]): fully_preserved - exact facial features, damp black hair, dark-navy trench coat, and silver collar pin from @Image1 are strictly kept.\n<Subject 2> (appears in [Shot 1]): fully_preserved - corridor architecture, terrazzo floor, and dual warm/cold lighting from @Image2 are retained.\n\ndetailed_description:\nThe target video is shot in a live-action, realistic Chinese urban suspense thriller cinema style on ARRI Alexa 35 with a 35mm lens and subtle 35mm film grain.\n[Shot 1] A medium shot opens inside <Subject 2> as the camera performs a Pull Out with small amplitude at slow speed. <Subject 1> (S1) pushes open the rusty iron door, steps onto the wet floor, and narrows his eyes slightly as he inspects the scratched latch. Keeping a deadpan expression, <Subject 1> (S1) says in a calm, steady Chinese male baritone: <d>[Chinese] 门锁被动过，刚才有人进来。</d> He closes his mouth naturally and raises his flashlight.\n\noverall_soundscape:\nHeavy rain outside softens as the iron door creaks loudly and clicks shut beneath the faint electrical buzz of a flickering fluorescent tube.\n\nnon_diegetic_music:\nThe low solo cello drone sustains quietly beneath his footsteps."
+  }
+]
